@@ -2,7 +2,7 @@
 
 Production-style LLM evaluation harness for finding hallucination, prompt brittleness, schema drift, and tool-use failures before they ship.
 
-![LLM Eval Notes workflow](docs/assets/llm-eval-notes-workflow-poster.png)
+![LLM Eval Notes workflow](docs/assets/llm-eval-notes-workflow.gif)
 
 [Watch the 8-second workflow video](docs/assets/llm-eval-notes-workflow.mp4)
 
