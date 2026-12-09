@@ -2,11 +2,7 @@
 
 Production-style LLM evaluation harness for finding hallucination, prompt brittleness, schema drift, and tool-use failures before they ship.
 
-![LLM Eval Notes workflow](docs/assets/llm-eval-notes-workflow.gif)
-
-[Watch the 8-second workflow video](docs/assets/llm-eval-notes-workflow.mp4)
-
-![Eval pipeline dashboard](docs/assets/eval-pipeline.svg)
+![LLM Eval Notes regression harness architecture](docs/assets/architecture-hero.png)
 
 ## What This Proves
 
